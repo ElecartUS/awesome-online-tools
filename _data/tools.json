@@ -5427,6 +5427,14 @@
     "featured": false
   },
   {
+    "name": "Elecart Overtime Calculator",
+    "url": "https://elecart.us/tools/overtime-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculates weekly overtime pay at time and a half or double time from an hourly rate and hours, using US federal overtime rules.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
