@@ -1,6 +1,6 @@
 name: Batch thanks and close
 
-on:
+"on":
   pull_request_target:
     types: [closed]
 
