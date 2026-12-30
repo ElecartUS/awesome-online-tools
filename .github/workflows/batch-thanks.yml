@@ -15,14 +15,13 @@ env:
 
 jobs:
   thanks:
-    if: contains(github.event.head_commit.message, 'Included in this batch')
     runs-on: ubuntu-latest
     steps:
       - name: Comment thanks and close included submissions
         uses: actions/github-script@v7
         with:
           script: |
-            const body = context.payload.head_commit.message || '';
+            const body = (context.payload.commits || []).map(c => c.message).join('\n');
             const selfNumber = 0;
             const dryRun = process.env.DRY_RUN === 'true';
             const marker = '<!-- awesome-batch-thanks -->';
